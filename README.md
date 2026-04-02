@@ -39,58 +39,6 @@ npm run dev
 npm run build
 ```
 
-4. Optional lint check:
-
-```bash
-npm run lint
-```
-
-## Assignment Requirement Coverage
-
-1. Dashboard Overview
-- Total Balance card
-- Income card
-- Expenses card
-- Line chart (balance trend)
-- Pie chart (category spending)
-
-2. Transactions Section
-- Table columns: Date, Amount, Category, Type
-- Search by category/type
-- Filter by transaction type
-- Sorting by date and amount
-
-3. Role-Based UI
-- Frontend role toggle (Viewer/Admin)
-- Viewer: read-only access
-- Admin: can add, edit, and delete transactions
-
-4. Insights Section
-- Highest spending category
-- Monthly expense comparison
-- Savings rate health indicator
-
-5. State Management
-- Managed using React useState/useMemo/useEffect
-- Covers transactions, filters, sorting, role, and form state
-
-6. UI/UX
-- Responsive layout (mobile + desktop)
-- Clean card-based interface
-- Empty-state handling for charts and transactions
-- Dark mode toggle
-
-## Optional Enhancements Included
-
-- Dark mode support
-- localStorage persistence
-- Mock API integration (simulated async fetch/save)
-- CSV export
-- JSON export
-- Advanced filtering (category, month, min/max amount)
-- Grouping (none/month/category/type)
-- Smooth interaction transitions
-
 ## Main Files
 
 - src/App.jsx
