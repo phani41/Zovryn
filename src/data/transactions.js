@@ -1,0 +1,88 @@
+const transactions = [
+  {
+    id: 't1',
+    date: '2026-01-02',
+    amount: 3200,
+    category: 'Salary',
+    type: 'income',
+  },
+  {
+    id: 't2',
+    date: '2026-01-05',
+    amount: 780,
+    category: 'Rent',
+    type: 'expense',
+  },
+  {
+    id: 't3',
+    date: '2026-01-09',
+    amount: 260,
+    category: 'Groceries',
+    type: 'expense',
+  },
+  {
+    id: 't4',
+    date: '2026-01-14',
+    amount: 140,
+    category: 'Transport',
+    type: 'expense',
+  },
+  {
+    id: 't5',
+    date: '2026-02-01',
+    amount: 3200,
+    category: 'Salary',
+    type: 'income',
+  },
+  {
+    id: 't6',
+    date: '2026-02-06',
+    amount: 800,
+    category: 'Rent',
+    type: 'expense',
+  },
+  {
+    id: 't7',
+    date: '2026-02-10',
+    amount: 220,
+    category: 'Utilities',
+    type: 'expense',
+  },
+  {
+    id: 't8',
+    date: '2026-02-16',
+    amount: 190,
+    category: 'Dining',
+    type: 'expense',
+  },
+  {
+    id: 't9',
+    date: '2026-03-01',
+    amount: 3250,
+    category: 'Salary',
+    type: 'income',
+  },
+  {
+    id: 't10',
+    date: '2026-03-04',
+    amount: 860,
+    category: 'Rent',
+    type: 'expense',
+  },
+  {
+    id: 't11',
+    date: '2026-03-08',
+    amount: 330,
+    category: 'Groceries',
+    type: 'expense',
+  },
+  {
+    id: 't12',
+    date: '2026-03-18',
+    amount: 170,
+    category: 'Health',
+    type: 'expense',
+  },
+]
+
+export default transactions

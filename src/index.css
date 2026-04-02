@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+:root {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  transition: background-color 180ms ease, color 180ms ease;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(217, 119, 6, 0.14) 0, transparent 24%),
+    radial-gradient(circle at 90% 20%, rgba(20, 184, 166, 0.14) 0, transparent 28%),
+    linear-gradient(150deg, #020617 0%, #0f172a 48%, #111827 100%);
+  color: #e2e8f0;
+}
+
+html {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
